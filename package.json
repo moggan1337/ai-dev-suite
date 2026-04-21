@@ -1,0 +1,11 @@
+{
+  "name": "ai-dev-suite",
+  "version": "1.0.0",
+  "description": "AI Development Suite",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "moggan1337",
+  "license": "MIT"
+}
